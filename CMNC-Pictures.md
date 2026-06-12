@@ -30,4 +30,14 @@
 <img width="1320" height="2433" alt="Mobile1" src="https://github.com/user-attachments/assets/1f64a58e-9767-4254-95a9-74d2e39a7377" />
 (url)Phone1
 <img width="1320" height="2466" alt="Mobile2" src="https://github.com/user-attachments/assets/280d2e95-e90e-4401-8e15-0b1823396046" />
-(rul)Phone2
+(url)Phone2
+
+<img width="2710" height="1062" alt="HTMLValidatorH" src="https://github.com/user-attachments/assets/ec6ec47a-05e5-4e27-ac87-e3893a2a40d5" />
+(url)HPValidator
+<img width="2620" height="1068" alt="HTMLValidatorC" src="https://github.com/user-attachments/assets/c7ec9a70-80dc-4ab9-a164-cd3cef632920" />
+(url)CUValidator
+<img width="2610" height="1610" alt="HTMLValidator" src="https://github.com/user-attachments/assets/c8b754bc-9e3b-49ce-b72e-ce6b4ade014f" />
+(url)TValidator
+
+
+
