@@ -19,3 +19,9 @@
 
 <img width="179" height="179" alt="cmnc-logo" src="https://github.com/user-attachments/assets/7c6786ad-c036-459c-ba50-61a913a4fb97" />
 (url)CMNCLogo
+
+<img width="1436" height="1022" alt="LighthouseMobile" src="https://github.com/user-attachments/assets/fc5aa193-a455-4fa5-a710-74e55ee3d2a9" />
+(url)Lighthouse Mobile
+
+<img width="1408" height="994" alt="LighthouseWebsite" src="https://github.com/user-attachments/assets/4fa7c245-cee4-4ac7-bdd6-fc06d5d51876" />
+(url)Lighthouse Website
