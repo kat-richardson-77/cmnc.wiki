@@ -10,3 +10,12 @@
 
 <img width="2856" height="1782" alt="TraningPage" src="https://github.com/user-attachments/assets/4d7ffb50-b5e3-4843-956b-d9a6a52a6f06" />
 (url)Training Test Screenshot
+
+<img width="150" height="150" alt="ENLogo" src="https://github.com/user-attachments/assets/253d10b0-db9e-439d-ba9a-bca4c801fa67" />
+(url)ENLogo
+
+<img width="829" height="837" alt="MENLLogo" src="https://github.com/user-attachments/assets/1a89cf5c-925d-43d2-a3ac-0ec24d56af59" />
+(url)MENLLogo
+
+<img width="179" height="179" alt="cmnc-logo" src="https://github.com/user-attachments/assets/7c6786ad-c036-459c-ba50-61a913a4fb97" />
+(url)CMNCLogo
