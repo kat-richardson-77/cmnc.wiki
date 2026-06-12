@@ -25,3 +25,9 @@
 
 <img width="1408" height="994" alt="LighthouseWebsite" src="https://github.com/user-attachments/assets/4fa7c245-cee4-4ac7-bdd6-fc06d5d51876" />
 (url)Lighthouse Website
+
+
+<img width="1320" height="2433" alt="Mobile1" src="https://github.com/user-attachments/assets/1f64a58e-9767-4254-95a9-74d2e39a7377" />
+(url)Phone1
+<img width="1320" height="2466" alt="Mobile2" src="https://github.com/user-attachments/assets/280d2e95-e90e-4401-8e15-0b1823396046" />
+(rul)Phone2
